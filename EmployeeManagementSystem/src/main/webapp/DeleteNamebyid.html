@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management Operations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            text-align: center;
+            margin-top: 40px;
+        }
+        h1 {
+            color: #2b6cb0;
+        }
+        .form-container {
+            background-color: #fff;
+            display: inline-block;
+            text-align: left;
+            padding: 30px 40px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            width: 350px;
+        }
+        h2 {
+            color: #2c5282;
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #2b6cb0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #1a4f8a;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Employee Management System</h1>
+    <form action="DeleteNamebyid" method="get">
+        <h2>Delete Employee</h2>
+            <label>Employee ID:</label>
+            <input type="number" name="id" required>
+
+            <button type="submit" name="action" value="delete">Delete Employee</button>
+        </form>
+    </body>
+</html>

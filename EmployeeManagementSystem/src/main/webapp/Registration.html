@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<style>
+    body {
+        text-align: center;
+        margin-top: 50px;
+        font-family: Arial, sans-serif;
+    }
+    form {
+        display: inline-block;
+        text-align: left;
+        padding: 20px;
+        border: 1px solid #ccc;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+    input, select, textarea {
+        display: block;
+        width: 300px; /* same width for all fields */
+        margin-bottom: 10px;
+        padding: 5px;
+        box-sizing: border-box;
+    }
+    input[type="submit"] {
+        width: 300px; /* same width as other fields */
+        padding: 7px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+    <form action="Registeration" method="get">
+        <h1>Employee Registration</h1>
+        <label for="id">id:</label>
+        <input type="text" id="id" name="id" required>
+       
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="age">Age:</label>
+        <input type="text" id="age" name="age" required>
+
+        <label for="designation">designation</label>
+        <input type="text" id="designation" name="designation" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" required>
+        
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
